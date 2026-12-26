@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#210A18">
+  <meta name="description" content="A little universe made to celebrate Ayesha. Happy New Year 2027 — from Tariq.">
+  <meta property="og:title" content="AYESHA — MY FOREVER | New Year 2027">
+  <meta property="og:description" content="A little universe, made with care for Ayesha. Happy New Year 2027.">
+  <meta property="og:type" content="website">
+  <title>AYESHA — MY FOREVER | New Year 2027</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="progress"><span id="progressBar"></span></div>
+  <header class="topbar">
+    <a class="brand" href="#intro" aria-label="Go to beginning">A<span>✦</span></a>
+    <nav id="chapterNav" aria-label="Chapter navigation">
+      <a href="#countdown">2027</a><a href="#universe">Universe</a><a href="#memories">Gallery</a><a href="#note">A Note</a>
+    </nav>
+    <button class="sound-btn" id="soundToggle" type="button" aria-pressed="false">♫ <span>Sound off</span></button>
+  </header>
+
+  <main>
+    <section class="screen intro" id="intro">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="intro-orbit orbit-one"></div><div class="intro-orbit orbit-two"></div>
+      <div class="intro-content">
+        <p class="eyebrow">A NEW YEAR EXPERIENCE · 2027</p>
+        <div class="hero-heart" aria-hidden="true"><span>✦</span></div>
+        <p class="kicker">একটা ছোট্ট আয়োজন...</p>
+        <h1 id="introName">আয়শা<span>...</span></h1>
+        <p class="lead">নতুন বছরের আনন্দে তোমার জন্য<br>একটি ছোট্ট ডিজিটাল পৃথিবী।</p>
+        <button class="primary-btn" id="enterBtn">শুরু হোক <span>✦</span></button>
+        <p class="tiny-note">SCROLL TO EXPLORE</p>
+      </div>
+      <div class="side-label">MADE WITH CARE · BY TARIQ</div>
+    </section>
+
+    <section class="screen countdown-section" id="countdown">
+      <div class="section-head">
+        <p class="eyebrow">CHAPTER 01 · A NEW BEGINNING</p>
+        <h2>নতুন বছর আসছে<span> ✧</span></h2>
+        <p>নতুন সম্ভাবনা, নতুন স্বপ্ন আর সুন্দর কিছু মুহূর্তের অপেক্ষা।</p>
+      </div>
+      <div class="countdown-wrap" id="countdownWrap">
+        <div class="time-card"><strong id="days">00</strong><span>দিন</span></div>
+        <div class="time-card"><strong id="hours">00</strong><span>ঘণ্টা</span></div>
+        <div class="time-card"><strong id="minutes">00</strong><span>মিনিট</span></div>
+        <div class="time-card"><strong id="seconds">00</strong><span>সেকেন্ড</span></div>
+      </div>
+      <h3 class="countdown-message" id="countdownMessage">২০২৭-এর অপেক্ষায়...</h3>
+      <p class="timezone">বাংলাদেশ সময় · Asia/Dhaka</p>
+      <a class="text-link" href="#universe">আরও দেখো <span>↓</span></a>
+    </section>
+
+    <section class="screen universe-section" id="universe">
+      <div class="universe-bg" aria-hidden="true"></div>
+      <div class="section-head">
+        <p class="eyebrow">CHAPTER 02 · YOUR LITTLE UNIVERSE</p>
+        <h2>একটু থেমে, আকাশটা দেখো</h2>
+        <p>প্রতিটি তারার মতো, প্রতিটি মানুষেরও নিজস্ব আলো আছে।</p>
+      </div>
+      <div class="cosmos" id="cosmos" role="img" aria-label="Animated glowing celestial heart surrounded by stars">
+        <div class="planet planet-a"></div><div class="planet planet-b"></div>
+        <div class="cosmic-heart"><span>✦</span></div>
+        <div class="ring ring-a"></div><div class="ring ring-b"></div>
+      </div>
+      <p class="universe-caption">তোমার স্বপ্নগুলো আলো ছড়াক, অনেক দূর পর্যন্ত।</p>
+      <button class="ghost-btn" id="sparkBtn">একটু আলো ছড়াও ✧</button>
+    </section>
+
+    <section class="screen memories-section" id="memories">
+      <div class="section-head">
+        <p class="eyebrow">CHAPTER 03 · LITTLE MOMENTS</p>
+        <h2>স্মৃতির ছোট্ট গ্যালারি</h2>
+        <p>এখানে নিজের পছন্দের ছবি ও ক্যাপশন যোগ করো।</p>
+      </div>
+      <div class="gallery" id="gallery"></div>
+      <p class="hint">ছবি বদলাতে <code>content.js</code> ফাইলে ছবির পথ ও ক্যাপশন সম্পাদনা করো।</p>
+    </section>
+
+    <section class="screen note-section" id="note">
+      <div class="section-head">
+        <p class="eyebrow">CHAPTER 04 · A NOTE FOR YOU</p>
+        <h2>একটি ছোট্ট চিঠি</h2>
+        <p>নতুন বছরের জন্য কিছু শুভকামনা।</p>
+      </div>
+      <div class="envelope" id="envelope">
+        <div class="envelope-flap"></div><div class="seal">✦</div>
+        <div class="envelope-label">FOR AYESHA</div>
+      </div>
+      <button class="primary-btn" id="openNote">চিঠিটি খোলো <span>✉</span></button>
+      <article class="letter hidden" id="letter">
+        <p id="letterText"></p>
+        <p class="signature">শুভেচ্ছান্তে,<br><b>তরীক</b> ✦</p>
+      </article>
+    </section>
+
+    <section class="screen reasons-section" id="reasons">
+      <div class="section-head">
+        <p class="eyebrow">CHAPTER 05 · TEN BRIGHT THINGS</p>
+        <h2>তোমার ১০টি সুন্দর দিক</h2>
+        <p>একটি করে কার্ডে ট্যাপ করে বার্তাটি দেখো।</p>
+      </div>
+      <div class="reason-grid" id="reasonGrid"></div>
+    </section>
+
+    <section class="screen celebration-section" id="celebration">
+      <div class="fireworks" id="fireworks" aria-hidden="true"></div>
+      <div class="celebration-content">
+        <p class="eyebrow">CHAPTER 06 · THE BIG MOMENT</p>
+        <div class="year-3d">2027</div>
+        <h2>শুভ নববর্ষ<br><span>আয়শা!</span> ✨</h2>
+        <p>নতুন বছরের প্রতিটি সকাল<br>নিয়ে আসুক নতুন আশা, শান্তি ও আনন্দ।</p>
+        <button class="primary-btn" id="fireworkBtn">আনন্দ ছড়িয়ে দাও ✧</button>
+      </div>
+    </section>
+
+    <section class="screen final-section" id="final">
+      <div class="final-glow"></div>
+      <p class="eyebrow">CHAPTER 07 · THE NEXT CHAPTER</p>
+      <div class="final-star">✦</div>
+      <h2>সময় এগিয়ে যাক,<br>স্বপ্নগুলোও ডানা মেলুক।</h2>
+      <p class="final-copy">প্রতিটি নতুন দিন হোক সুন্দর কিছু শেখার,<br>হাসার এবং নিজের মতো করে এগিয়ে যাওয়ার।</p>
+      <div class="final-sign">শুভেচ্ছাসহ,<br><strong>তরীক</strong></div>
+      <button class="ghost-btn" id="replayBtn">আবার শুরু থেকে দেখো ↺</button>
+      <button class="copy-btn" id="copyBtn">লিংক কপি করো ⧉</button>
+      <p class="footer-note">AYESHA · NEW YEAR 2027</p>
+    </section>
+  </main>
+
+  <button class="surprise" id="surpriseBtn" aria-label="Show a surprise">✧</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
